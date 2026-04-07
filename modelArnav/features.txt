@@ -1,0 +1,5 @@
+voltage
+current
+power
+voltage_rate
+current_rate
